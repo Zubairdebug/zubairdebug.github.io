@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.zubairdebug.mbbs",
-    "sha256_cert_fingerprints": [" F8:49:10:C6:28:68:2B:A0:A5:2A:C0:D0:50:61:E2:51:4A:38:78:0A:8E:6E:5A:C3:46:A8:8C:46:42:3C:4A:72"]
+    "sha256_cert_fingerprints": ["F8:49:10:C6:28:68:2B:A0:A5:2A:C0:D0:50:61:E2:51:4A:38:78:0A:8E:6E:5A:C3:46:A8:8C:46:42:3C:4A:72"]
   }
 }]
